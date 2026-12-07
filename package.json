@@ -1,0 +1,14 @@
+{
+  "name": "free-printable-paperwork-kit",
+  "version": "1.0.0",
+  "description": "Free fillable, printable worksheets for adults drowning in paper: bill tracker, medication list, emergency contacts, and document locator. Credit: Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

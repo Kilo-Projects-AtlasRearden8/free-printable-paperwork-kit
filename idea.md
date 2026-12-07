@@ -1,0 +1,6 @@
+Problem: Adults drowning in household paper miss due dates and lose critical info because bills, medication lists, emergency contacts, and document locations live in junk drawers with no system. Real example: a caregiver misses a parent's blood-pressure medication refill because the handwritten medication list is buried under mail, then pays for an avoidable urgent-care visit.
+Who: Adults managing household paperwork — especially seniors, caregivers, and adults with ADHD or low energy who find paper overwhelming.
+Today: They stuff drawers and forget due dates; paper gets lost, bills go late, medications get missed, and no one knows where documents are in an emergency. Coping means piles, anxiety, and reactive scrambling.
+Alternatives: 1) Rocket Money/Mint bill tracking — requires linking bank accounts, creating accounts, ongoing subscriptions, and nothing printable for emergencies. 2) Etsy printable planners — cost money per sheet, not fillable digitally, no local-first guarantee, scattered across shops.
+Why this wins: Free, fillable worksheets (Markdown source + printable HTML), no account needed, nothing leaves your device, covers bills, medications, emergency contacts, and document locator in one kit, credit Asdale Dynamics, LLC.
+VERDICT: BUILD

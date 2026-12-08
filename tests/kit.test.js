@@ -59,6 +59,22 @@ describe('paperwork kit files exist', () => {
   });
 });
 
+describe('Markdown worksheets are fillable and credited', () => {
+  for (const rel of MD_FILES) {
+    test(`${rel} credits Asdale Dynamics, LLC`, () => {
+      assert.ok(/Asdale Dynamics, LLC/.test(read(rel)), `${rel} credits Asdale Dynamics, LLC`);
+    });
+    test(`${rel} is labeled fillable and printable`, () => {
+      const text = read(rel).toLowerCase();
+      assert.ok(/fillable/.test(text), `${rel} is labeled fillable`);
+      assert.ok(/printable/.test(text), `${rel} is labeled printable`);
+    });
+    test(`${rel} contains fillable blank cells`, () => {
+      assert.ok(/\| +\|/.test(read(rel)), `${rel} contains fillable blank cells`);
+    });
+  }
+});
+
 describe('HTML worksheets are valid and printable', () => {
   for (const rel of HTML_FILES) {
     test(`${rel} parses as valid HTML`, () => {
